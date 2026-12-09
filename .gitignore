@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Wed Dec  9 14:47:26 2026
+
+@author: Gwage
+"""
+# Python cache files
+__pycache__/
+*.py[cod]
+# Virtual environments
+.venv/
+venv/
+# Spyder settings
+.spyproject/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Local secrets
+.env
